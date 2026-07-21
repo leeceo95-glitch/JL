@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Pricing",
+  "description": "An interactive, highly-polished replica of the TradingView pricing and plans page, complete with subscription plan switching, full comparison breakdown, custom checkout simulator, and interactive FAQs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
